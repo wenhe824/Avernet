@@ -1,0 +1,11 @@
+{"trial": 1, "scope": "1:regular:speak", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 5228.24}
+{"trial": 2, "scope": "1:regular:vote", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 5592.1}
+{"trial": 3, "scope": "1:pk:speak", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 5194.83}
+{"trial": 4, "scope": "1:pk:vote", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 4598.06}
+{"trial": 5, "scope": "1:regular:speak", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 6809.86}
+{"trial": 6, "scope": "1:regular:vote", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 4343.3}
+{"trial": 7, "scope": "1:pk:speak", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 4013.89}
+{"trial": 8, "scope": "1:pk:vote", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 4607.73}
+{"trial": 9, "scope": "1:regular:speak", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 4513.04}
+{"trial": 10, "scope": "1:regular:vote", "commands": 5, "posts": 2, "error": "SUBMISSION_UNCERTAIN", "reopened": "accepted-2", "replay": "duplicate", "elapsed_ms": 4458.72}
+

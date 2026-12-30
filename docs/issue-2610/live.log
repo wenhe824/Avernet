@@ -1,0 +1,18 @@
+Local BCS healthy. Running repository HTTP story with fixture Provider.
+Receipt 1: accepted original, rejected wrong session and conflicting copy
+Run failure, queue=False: creator-only result, typed reason, completed nodes and private Send verified
+Receipt 2: accepted original, rejected wrong session and conflicting copy
+Run timeout, queue=False: creator-only result, typed reason, completed nodes and private Send verified
+Receipt 3: accepted original, rejected wrong session and conflicting copy
+Run abort, queue=False: creator-only result, typed reason, completed nodes and private Send verified
+Receipt 4: accepted original, rejected wrong session and conflicting copy
+Run scope closed, queue=False: active Run aborted, result access and Send suppressed
+Receipt 5: accepted original, rejected wrong session and conflicting copy
+Run failure, queue=True: creator-only result, typed reason, completed nodes and private Send verified
+Receipt 6: accepted original, rejected wrong session and conflicting copy
+Run timeout, queue=True: creator-only result, typed reason, completed nodes and private Send verified
+Receipt 7: accepted original, rejected wrong session and conflicting copy
+Run abort, queue=True: creator-only result, typed reason, completed nodes and private Send verified
+Receipt 8: accepted original, rejected wrong session and conflicting copy
+Run scope closed, queue=True: active Run aborted, result access and Send suppressed
+
